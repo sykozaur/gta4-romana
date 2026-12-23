@@ -17,8 +17,7 @@ titlurile rămân ca în original, iar numele tastelor (MOUSE, SPACE, ENTER, W A
 3. Pune `american.gxt` din arhivă în locul lui.
 4. Pornește jocul cu limba **English**.
 
-Dacă în joc apar pătrățele sau litere lipsă în loc de ă / ș / ț, folosește `american-fara-diacritice.gxt` (redenumește-l
-în `american.gxt`).
+Textele sunt scrise fără diacritice (a, s, t în loc de ă, ș, ț), pentru că fontul jocului nu are aceste litere.
 
 ## Construire din fișierul tău original
 
@@ -27,7 +26,6 @@ jocului. Le poți aplica peste `american.gxt` din jocul tău (Python 3):
 
 ```
 python tools/apply.py "C:\…\GTAIV\common\text\american.gxt" american.gxt
-python tools/apply.py "C:\…\GTAIV\common\text\american.gxt" american.gxt --fara-diacritice
 ```
 
 `tools/gxt.py` citește și scrie formatul GXT din GTA IV (versiunea 4, text UTF-16).
